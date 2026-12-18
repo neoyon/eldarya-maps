@@ -367,6 +367,10 @@ const lieux = [
       { nom: "Brassard Snow Lady", image: "images/items/snow-lady-armband.webp" },
       { nom: "Coiffe Feral Nomad", image: "images/items/feral-nomad-headdress.webp" },
       { nom: "Chapeau Crylasm", image: "images/items/crylasm-hat.webp" },
+      { nom: "Collier Star Angel", image: "images/items/collier-star-angel.webp" },
+      { nom: "Bijou de tête Frosted Whisper", image: "images/items/bijou-frosted-whisper.png" },
+      { nom: "Bottes Winter Warrior", image: "images/items/bottes-winter-warrior.webp" },
+      { nom: "Cristaux jambes Snow Queen", image: "images/items/cristaux-jambes-snow-queen.webp" },
     ]
   },
   {
