@@ -86,6 +86,8 @@ const lieux = [
       { nom: "Bois", image: "images/items/antlers.webp" },
       { nom: "Bretelles de Noël", image: "images/items/christmas-suspenders.webp" },
       { nom: "Ceinture Valkyrie Spirit", image: "images/items/valkyrie-spirit-belt.webp" },  // déduit
+      { nom: "Couronne Ice Master", image: "images/items/couronne-ice-master.webp" },
+      { nom: "Confettis Disco Ice Skater", image: "images/items/confettis-disco-ice-skater.webp" },
     ]
   },
   {
@@ -156,6 +158,7 @@ const lieux = [
       { nom: "Diadème Shiny Lady", image: "images/items/shiny-lady-tiara.webp" },
       { nom: "Visage gelé", image: "images/items/frozen-face.webp" },
       { nom: "Ceinture Myre's Saint", image: "images/items/myre-s-saint-belt.webp" },  // déduit
+      { nom: "Auréole Snow Queen", image: "images/items/aureole-snow-queen.webp" },
     ]
   },
   {
@@ -335,6 +338,7 @@ const lieux = [
     x: 70.0, y: 38.5,
     energie: "15", temps: "25 min",
     objets: [
+      { nom: "Cristal Boréal", image: "images/items/cristal-boreal.webp" },
       { nom: "Clin d'œil", image: "images/items/wink.webp" },  // probable
       { nom: "Jupe Reindeer Keeper", image: "images/items/reindeer-keeper-skirt.webp" },
       { nom: "Spartiates Frosted Whisper", image: "images/items/frosted-whisper-sandals.webp" },
@@ -346,6 +350,7 @@ const lieux = [
       { nom: "Bonnet Christmas Elf", image: "images/items/christmas-elf-bonnet.webp" },
       { nom: "Bonnet du Père Noël", image: "images/items/santa-claus-hat.webp" }, 
       { nom: "Ceinture Christmas Elf", image: "images/items/christmas-elf-belt.webp" },
+      { nom: "Chaussures Shiny Lady", image: "images/items/chaussures-shiny-lady.webp" },
     ]
   },
   {
@@ -373,6 +378,7 @@ const lieux = [
       { nom: "Cristaux jambes Snow Queen", image: "images/items/cristaux-jambes-snow-queen.webp" },
       { nom: "Faucilles Frozen Soldier", image: "images/items/faucilles-frozen-soldier.webp" },
       { nom: "Épées Winter Warrior", image: "images/items/epees-winter-warrior.webp" },
+      { nom: "Nœud papillon Christmas Elf", image: "images/items/noeud-pap-christmas-elf.webp" },
     ]
   },
   {
