@@ -379,6 +379,7 @@ const lieux = [
       { nom: "Faucilles Frozen Soldier", image: "images/items/faucilles-frozen-soldier.webp" },
       { nom: "Épées Winter Warrior", image: "images/items/epees-winter-warrior.webp" },
       { nom: "Nœud papillon Christmas Elf", image: "images/items/noeud-pap-christmas-elf.webp" },
+      { nom: "Écharpe Snow Queen", image: "images/items/echarpe-snow-queen.webp" },
     ]
   },
   {
