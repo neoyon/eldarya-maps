@@ -273,8 +273,8 @@ const lieux = [
     energie: "15", temps: "25 min",
     objets: [
       { nom: "Pinigin", image: "images/items/pinigin.webp" },
-      { nom: "Moonstone", image: "images/items/moonstone.webp" },
-      { nom: "Iced Pudding", image: "images/items/iced-pudding.webp" },
+      { nom: "Pierre de lune", image: "images/items/moonstone.webp" },
+      { nom: "Pudding glacé", image: "images/items/iced-pudding.webp" },
       { nom: "Haut Winter Warrior", image: "images/items/winter-warrior-top.webp" },
       { nom: "Robe Queen of the North", image: "images/items/queen-of-the-north-dress-back.webp" },
       { nom: "Robe Night Owl", image: "images/items/night-owl-dress.webp" },  // déduit
@@ -286,6 +286,7 @@ const lieux = [
       { nom: "Gants Dragon's Hunter", image: "images/items/dragon-hunter-gloves.webp" },  // déduit
       { nom: "Noeud à motifs", image: "images/items/patterned-bow.webp" },
       { nom: "Boucles d'oreilles Disco Ice Skater", image: "images/items/disco-ice-skater-earrings.webp" },  // déduit
+      { nom: "Sac Pinpipou Caretaker", image: "images/items/sac-pinpipou-caretaker.webp" },
     ]
   },
   {
@@ -319,6 +320,8 @@ const lieux = [
     x: 50.8, y: 87.3,
     energie: "10", temps: "10 min",
     objets: [
+      { nom: "Sablé de Noël", image: "images/items/sable-de-noel.webp" },
+      { nom: "Joueuse", image: "images/items/joueuse.webp" },
       { nom: "Belldandy", image: "images/items/belldandy.webp" },
       { nom: "Ygritte", image: "images/items/ygritte.webp" },
       { nom: "Top Candy Lady", image: "images/items/candy-lady-top.webp" },  // probable
@@ -331,6 +334,7 @@ const lieux = [
       { nom: "Écharpe de guirlande", image: "images/items/garland-scarf.webp" },  // probable
       { nom: "Couronne Queen of the North", image: "images/items/queen-of-the-north-crown.webp" },
       { nom: "Ceinture Gift Bringer", image: "images/items/gift-bringer-belt.webp" },
+      { nom: "Boucles d'oreilles Glassy Light Queen", image: "images/items/boucles-oreilles-glassy-light-queen.webp" },
     ]
   },
   {
@@ -405,6 +409,7 @@ const lieux = [
       { nom: "Gants North Savage", image: "images/items/north-savage-gloves.webp" },  // déduit
       { nom: "Couronne Gift Bringer", image: "images/items/gift-bringer-crown.webp" },
       { nom: "Barbe du Père Noël", image: "images/items/santa-claus-beard.webp" },  // probable
+      { nom: "Veste Glassy Light Queen", image: "images/items/veste-glassy-light-queen.webp" },
     ]
   },
   {
