@@ -161,8 +161,7 @@ const lieux = [
       { nom: "Plume Myre's Saint", image: "images/items/myre-s-saint-feather.webp" },
       { nom: "Bracelets Night Owl", image: "images/items/night-owl-bracelets.webp" },  // déduit
       { nom: "Épée du chasseur", image: "images/items/hunter-sword.webp" },
-      { nom: "Écharpe North Savage", image: "images/items/north-savage-scarf-and-necklace.webp" },  // probable
-      { nom: "Diadème Shiny Lady", image: "images/items/shiny-lady-tiara.webp" },
+      { nom: "Écharpe avec collier North Savage", image: "images/items/north-savage-scarf-and-necklace.webp" },  // probable
       { nom: "Visage gelé", image: "images/items/frozen-face.webp" },
       { nom: "Ceinture Myre's Saint", image: "images/items/myre-s-saint-belt.webp" },  // déduit
       { nom: "Auréole Snow Queen", image: "images/items/aureole-snow-queen.webp" },
