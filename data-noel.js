@@ -122,7 +122,7 @@ const lieux = [
     x: 9.2, y: 62.1,
     energie: "10", temps: "15 min",
     objets: [
-      { nom: "Pomponeige", image: "images/items/bloobun.webp" },  // probable
+      { nom: "Bloobun", image: "images/items/bloobun.webp" },  // probable
       { nom: "Nepeta Gelées", image: "images/items/frozen-nepeta.webp" },  // probable
       { nom: "Maggy", image: "images/items/maggy.webp" },
       { nom: "Sous-vêtements Festive Pilgrim", image: "images/items/festive-pilgrim-lingerie.webp" },
