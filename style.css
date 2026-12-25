@@ -237,7 +237,7 @@ body.noel #fermer-intro:focus-visible { background: rgba(255, 107, 107, 0.3); }
 
 /* Infobulle : lilas → bleu glacé */
 body.noel #infobulle { background: #eef5fb; }
-body.noel #infobulle li { background: #d3e0ee; }
+body.noel #infobulle li { background: #9ea5ad; }
 
 /* ---- Barre de recherche ---- */
 :root {
