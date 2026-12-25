@@ -137,10 +137,10 @@ const lieux = [
       { nom: "Lance Yeti's Hunter", image: "images/items/yeti-s-hunter-spear.webp" },
       { nom: "Gants Frozen Soldier", image: "images/items/frozen-soldier-gloves.webp" },
       { nom: "Lunettes Myre's Saint", image: "images/items/myre-s-saint-glasses.webp" },
+      { nom: "Gouttelettes Winter Faerie", image: "images/items/gouttelettes-winter-faerie.webp" },
       { nom: "Parc de la Fontaine", image: "images/items/fountain-park.webp" },  // probable
       { nom: "Winter Morning", image: "images/items/winter-morning.webp" },  // À VÉRIFIER : page FR uniquement
       { nom: "Fabrique de jouets", image: "images/items/toy-factory.webp" },  // À VÉRIFIER : page FR uniquement
-      { nom: "Gouttelettes Winter Faerie", image: "images/items/gouttelettes-winter-faerie.webp" },
     ]
   },
   {
