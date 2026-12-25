@@ -37,6 +37,7 @@ const lieux = [
       { nom: "Capuche Winter Warrior", image: "images/items/winter-warrior-hood.webp" },
       { nom: "Perle Magicold Girl", image: "images/items/magicold-girl-pearl.webp" },
       { nom: "Armure hanche Frozen Soldier", image: "images/items/frozen-soldier-hip-armor.webp" },
+      { nom: "Casque Valkyrie Spirit", image: "images/items/casque-valkyrie-spirit.webp" },
     ]
   },
   {
@@ -215,6 +216,7 @@ const lieux = [
       { nom: "Maquillage Feral Nomad", image: "images/items/feral-nomad-makeup.webp" },
       { nom: "Ceinture North Savage", image: "images/items/north-savage-belt.webp" },
       { nom: "Pluie de Confiseries", image: "images/items/shower-of-sweets.webp" },  // probable
+      { nom: "Flocons", image: "images/items/flocons.webp" },
     ]
   },
   {
