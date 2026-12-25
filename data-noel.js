@@ -27,12 +27,13 @@ const lieux = [
     objets: [
       { nom: "Cristale", image: "images/items/cristale.webp" },
       { nom: "Janet", image: "images/items/janet.webp" },
+      { nom: "Louison", image: "images/items/louison.webp" },
       { nom: "Robe Winter Faerie", image: "images/items/winter-faerie-dress.webp" },  // déduit
       { nom: "Manteau Gift Bringer", image: "images/items/gift-bringer-coat.webp" },
       { nom: "Manteau Snow Lady", image: "images/items/snow-lady-coat.webp" },
       { nom: "Guêtres Frozen Soldier", image: "images/items/frozen-soldier-warmers.webp" },
       { nom: "Bottes Frozen Soldier", image: "images/items/frozen-soldier-boots.webp" },  // déduit
-      { nom: "Faucilles Frozen Soldier", image: "images/items/frozen-soldier-sickles.webp" },
+      { nom: "Diadème Shiny Lady", image: "images/items/diademe-shiny-lady.webp" },
       { nom: "Capuche Winter Warrior", image: "images/items/winter-warrior-hood.webp" },
       { nom: "Perle Magicold Girl", image: "images/items/magicold-girl-pearl.webp" },
       { nom: "Armure hanche Frozen Soldier", image: "images/items/frozen-soldier-hip-armor.webp" },
@@ -44,8 +45,9 @@ const lieux = [
     energie: "10", temps: "15 min",
     objets: [
       { nom: "Perceed", image: "images/items/perceed.webp" },
-      { nom: "Icy Sled", image: "images/items/icy-sled.webp" },
+      { nom: "Luge Glacée", image: "images/items/icy-sled.webp" },
       { nom: "Tilda", image: "images/items/tilda.webp" },
+      { nom: "Peau gelée", image: "images/items/peau-gelee.webp" },
       { nom: "Body gelé", image: "images/items/frozen-body.webp" },
       { nom: "Chemise Matryoshka Princess", image: "images/items/matryoshka-princess-shirt.webp" },
       { nom: "Haut Reindeer Keeper", image: "images/items/reindeer-keeper-top.webp" },  // déduit
@@ -61,6 +63,7 @@ const lieux = [
       { nom: "Chapeau Myre's Saint", image: "images/items/myre-s-saint-hat.webp" },
       { nom: "Yeux gelés", image: "images/items/frozen-eyes.webp" },
       { nom: "Ceinture Reindeer Keeper", image: "images/items/reindeer-keeper-belt.webp" },  // déduit
+      { nom: "Écharpe North Savage", image: "images/items/echarpe-north-savage.webp" },
     ]
   },
   {
@@ -95,9 +98,12 @@ const lieux = [
     x: 25.3, y: 50.9,
     energie: "10", temps: "15 min",
     objets: [
+      { nom: "Noeud de Noël", image: "images/items/noeud-de-noel.webp" },
+      { nom: "Feuille givrée", image: "images/items/feuille-givree.webp" },
       { nom: "Wendy", image: "images/items/wendy.webp" },
       { nom: "Matriona", image: "images/items/matriona.webp" },
       { nom: "Shiva", image: "images/items/shiva.webp" },
+      { nom: "Laurine", image: "images/items/laurine.webp" },
       { nom: "Tablier Candy Lady", image: "images/items/candy-lady-apron.webp" },
       { nom: "Body Snow Lady", image: "images/items/snow-lady-body-blouse.webp" },  // déduit
       { nom: "Armure Dragon's Hunter", image: "images/items/dragon-hunter-armor.webp" },
@@ -108,6 +114,7 @@ const lieux = [
       { nom: "Bras gelés", image: "images/items/frozen-arms.webp" },  // probable
       { nom: "Houx Star Angel", image: "images/items/star-angel-holly.webp" },
       { nom: "Boucles d'oreilles flocon", image: "images/items/snowflake-earrings.webp" },
+      { nom: "Body Valkyrie Spirit", image: "images/items/valkyrie-spirit-body-armor.webp" },
     ]
   },
   {
@@ -133,6 +140,7 @@ const lieux = [
       { nom: "Parc de la Fontaine", image: "images/items/fountain-park.webp" },  // probable
       { nom: "Winter Morning", image: "images/items/winter-morning.webp" },  // À VÉRIFIER : page FR uniquement
       { nom: "Fabrique de jouets", image: "images/items/toy-factory.webp" },  // À VÉRIFIER : page FR uniquement
+      { nom: "Gouttelettes Winter Faerie", image: "images/items/gouttelettes-winter-faerie.webp" },
     ]
   },
   {
@@ -142,7 +150,6 @@ const lieux = [
     objets: [
       { nom: "Aurorca", image: "images/items/aurorca.webp" },
       { nom: "Body Disco Ice Skater", image: "images/items/disco-ice-skater-body-blouse.webp" },  // déduit
-      { nom: "Body Valkyrie Spirit", image: "images/items/valkyrie-spirit-body-armor.webp" },
       { nom: "Epaulières Ice Master", image: "images/items/ice-master-shoulder-pads.webp" },
       { nom: "Veste Magicold Girl", image: "images/items/magicold-girl-jacket.webp" },  // déduit
       { nom: "Collants Festive Pilgrim", image: "images/items/festive-pilgrim-tights.webp" },  // déduit
@@ -166,8 +173,11 @@ const lieux = [
     x: 64.2, y: 8.9,
     energie: "15", temps: "20 min",
     objets: [
+      { nom: "Carotte Ensorcelée", image: "images/items/carotte-ensorcelee.webp" },
+      { nom: "Candy Cane", image: "images/items/candy-cane.webp" },
       { nom: "Artémis", image: "images/items/artemis.webp" },
       { nom: "Arégonde", image: "images/items/aregonde.webp" },
+      { nom: "Peau Ice Master", image: "images/items/peau-ice-master.webp" },
       { nom: "Sous-vêtements festifs", image: "images/items/festive-lingerie.webp" },
       { nom: "Haut Magicold Girl", image: "images/items/magicold-girl-top.webp" },
       { nom: "Haut Frozen Soldier", image: "images/items/frozen-soldier-top.webp" },
@@ -181,6 +191,9 @@ const lieux = [
       { nom: "Makeup Disco Ice Skater", image: "images/items/disco-ice-skater-makeup.webp" },  // probable
       { nom: "Ceinture Frozen Soldier", image: "images/items/frozen-soldier-belt.webp" },
       { nom: "Nœud Candy Lady", image: "images/items/candy-lady-bow.webp" },
+      { nom: "Boule de Noël enchantée", image: "images/items/enchanted-christmas-ornament.webp" },
+      { nom: "Voile Glassy Light Queen", image: "images/items/voile-glassy-light-queen.webp" },
+      { nom: "Collier Queen of the North", image: "images/items/collier-queen-of-the-north.webp" },
       { nom: "Allée des Arches", image: "images/items/alley-of-arches.webp" },  // À VÉRIFIER : page FR uniquement
     ]
   },
@@ -227,6 +240,7 @@ const lieux = [
     energie: "10", temps: "10 min",
     objets: [
       { nom: "Ocemas", image: "images/items/ocemas.webp" },
+      { nom: "Fétiche d'oiseau", image: "images/items/fetiche-oiseau.webp" },
       { nom: "Robe Winter Warrior", image: "images/items/winter-warrior-dress.webp" },
       { nom: "Veste The Nutcracker", image: "images/items/the-nutcracker-jacket.webp" },
       { nom: "Jupe Snowball Lady", image: "images/items/snowball-lady-skirt.webp" },
@@ -355,6 +369,7 @@ const lieux = [
       { nom: "Bonnet du Père Noël", image: "images/items/santa-claus-hat.webp" }, 
       { nom: "Ceinture Christmas Elf", image: "images/items/christmas-elf-belt.webp" },
       { nom: "Chaussures Shiny Lady", image: "images/items/chaussures-shiny-lady.webp" },
+      { nom: "Fourrure Winter Warrior", image: "images/items/fourrure-winter-warrior.webp" },
     ]
   },
   {
@@ -362,6 +377,7 @@ const lieux = [
     x: 85.5, y: 31.1,
     energie: "15", temps: "20 min",
     objets: [
+      { nom: "Flocon Parfait", image: "images/items/flocon-parfait.webp" },
       { nom: "Marie", image: "images/items/marie.webp" },
       { nom: "Robe Myre's Saint", image: "images/items/myre-s-saint-dress.webp" },  // déduit
       { nom: "Robe Shiny Lady", image: "images/items/shiny-lady-dress.webp" },  // déduit
@@ -401,7 +417,6 @@ const lieux = [
       { nom: "Chaussures Star Angel", image: "images/items/star-angel-shoes.webp" },
       { nom: "Chaussures Pinpipou Caretaker", image: "images/items/pinpipou-caretaker-shoes.webp" },
       { nom: "Bottes Dragon's Hunter", image: "images/items/dragon-hunter-botts.webp" },
-      { nom: "Boule de Noël enchantée", image: "images/items/enchanted-christmas-ornament.webp" },  // probable
       { nom: "Bracelets Snowball Lady", image: "images/items/snowball-lady-bracelets.webp" },
       { nom: "Verre de pétillant", image: "images/items/glass-of-bubbly.webp" },  // probable
       { nom: "Brosse Pinpipou Caretaker", image: "images/items/pinpipou-caretaker-brush.webp" },
@@ -410,6 +425,7 @@ const lieux = [
       { nom: "Couronne Gift Bringer", image: "images/items/gift-bringer-crown.webp" },
       { nom: "Barbe du Père Noël", image: "images/items/santa-claus-beard.webp" },  // probable
       { nom: "Veste Glassy Light Queen", image: "images/items/veste-glassy-light-queen.webp" },
+      { nom: "Chapeau Pinpipou Caretaker", image: "images/items/chapeau-pinpipou-caretaker.webp" },
     ]
   },
   {
@@ -426,6 +442,7 @@ const lieux = [
       { nom: "Lunettes Disco Ice Skater", image: "images/items/disco-ice-skater-glasses.webp" },
       { nom: "Joues roses", image: "images/items/red-cheeks.webp" },  // probable
       { nom: "Corset à motifs", image: "images/items/patterned-corset.webp" },  // probable
+      { nom: "Bracelets Snowball Lady", image: "images/items/bracelets-snowball-lady.webp" },
     ]
   },
   {
@@ -433,6 +450,8 @@ const lieux = [
     x: 85.5, y: 89.3,
     energie: "10", temps: "15 min",
     objets: [
+      { nom: "Larmes de Snégourotchka", image: "images/items/larmes-de-sneg.webp" },
+      { nom: "Sablé de Noël", image: "images/items/sable-de-noel.webp" },
       { nom: "Gwendoline", image: "images/items/gwendoline.webp" },
       { nom: "Cristaux Frosted Whisper", image: "images/items/frosted-whisper-crystals.webp" },
       { nom: "Haut Crylasm", image: "images/items/crylasm-sweater.webp" },  // probable
@@ -447,6 +466,7 @@ const lieux = [
       { nom: "Bâton de marche Festive Pilgrim", image: "images/items/festive-pilgrim-handstaff.webp" },
       { nom: "Bracelets Shiny Lady", image: "images/items/shiny-lady-bracelets.webp" },
       { nom: "Bracelets en fourrure", image: "images/items/furry-bracelets.webp" },  // probable
+      { nom: "Chaussettes Pinpipou Caretaker", image: "images/items/chaussettes-pinpipou.webp" },
       { nom: "Devanture de la fabrique", image: "images/items/toy-factory-facade.webp" },  // À VÉRIFIER : page FR uniquement
     ]
   },
