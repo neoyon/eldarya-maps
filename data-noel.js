@@ -65,6 +65,7 @@ const lieux = [
       { nom: "Yeux gelés", image: "images/items/frozen-eyes.webp" },
       { nom: "Ceinture Reindeer Keeper", image: "images/items/reindeer-keeper-belt.webp" },  // déduit
       { nom: "Écharpe North Savage", image: "images/items/echarpe-north-savage.webp" },
+      { nom: "Short Pinpipou Caretaker", image: "images/items/short-pinpipou.webp" },
     ]
   },
   {
