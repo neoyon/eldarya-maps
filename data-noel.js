@@ -38,6 +38,7 @@ const lieux = [
       { nom: "Perle Magicold Girl", image: "images/items/magicold-girl-pearl.webp" },
       { nom: "Armure hanche Frozen Soldier", image: "images/items/frozen-soldier-hip-armor.webp" },
       { nom: "Casque Valkyrie Spirit", image: "images/items/casque-valkyrie-spirit.webp" },
+      { nom: "Écharpe Yeti's Hunter", image: "images/items/echarpe-yeti-hunter.webp" },
     ]
   },
   {
